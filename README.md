@@ -18,7 +18,7 @@ End-to-end training and closed-loop MuJoCo evaluation of **Action Chunking with 
 
 | Success Rollout (5k steps) | Failure Rollout (5k steps) |
 | :---: | :---: |
-| ![ALOHA Success](aloha_act5k_success_epX.gif) | ![ALOHA Failure](aloha_act5k_fail_epY.gif) |
+| ![ALOHA Success](aloha_act5k_success_ep2.gif) | ![ALOHA Failure](aloha_act5k_fail_ep0.gif) |
 
 ## Next Steps
 - Training longer (`50k–100k` steps) and evaluating `temporal_ensemble_coeff` to improve handover smoothness and success rate.
